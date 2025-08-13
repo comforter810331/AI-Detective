@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of AI 偵探!(部屬方案測試)",
+  "description": "An interactive detective game where players solve AI-generated mysteries by questioning NPCs. Features single and multiplayer modes, scoring, and voice input.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "prompt": ""
+}
